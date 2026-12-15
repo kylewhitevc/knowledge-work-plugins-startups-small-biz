@@ -237,7 +237,7 @@ At the end of this skill, Claude should produce a **2-page Problem Ideation Docu
   - Degree of competition (low/medium/high)
   - The user's edge/advantage
 
-- **Next Steps:** First 3 concrete experiments or analyses
+- **Next Steps:** First 3 concrete experiments or analyzes
 
 ## Key Principles to Remember
 

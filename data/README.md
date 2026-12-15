@@ -10,7 +10,7 @@ claude plugins add knowledge-work-plugins/data
 
 ## What It Does
 
-This plugin transforms Claude into a data analyst collaborator. It helps you explore datasets, write optimized SQL, build visualizations, create interactive dashboards, and validate analyses before sharing with stakeholders.
+This plugin transforms Claude into a data analyst collaborator. It helps you explore datasets, write optimized SQL, build visualizations, create interactive dashboards, and validate analyzes before sharing with stakeholders.
 
 ### With a Data Warehouse Connection
 
@@ -18,7 +18,7 @@ Connect your data warehouse MCP server (e.g., Snowflake, Databricks, BigQuery, o
 
 - Query your data warehouse directly
 - Explore schemas and table metadata
-- Run analyses end-to-end without copy-pasting
+- Run analyzes end-to-end without copy-pasting
 - Iterate on queries based on results
 
 ### Without a Data Warehouse Connection
@@ -29,7 +29,7 @@ Without a data warehouse connection, paste SQL results or upload CSV/Excel files
 
 | Command | Description |
 |---------|-------------|
-| `/analyze` | Answer data questions -- from quick lookups to full analyses |
+| `/analyze` | Answer data questions -- from quick lookups to full analyzes |
 | `/explore-data` | Profile and explore a dataset to understand its shape, quality, and patterns |
 | `/write-query` | Write optimized SQL for your dialect with best practices |
 | `/create-viz` | Create publication-quality visualizations with Python |

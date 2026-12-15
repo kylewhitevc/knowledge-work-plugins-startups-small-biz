@@ -242,7 +242,7 @@ signalingWs.send(JSON.stringify({
 }));
 ```
 
-Treat `STREAM_CLOSE_RESP` as acknowledgement, then continue with local cleanup.
+Treat `STREAM_CLOSE_RESP` as acknowledgment, then continue with local cleanup.
 
 ## SDK-Specific Issues
 

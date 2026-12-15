@@ -6,7 +6,7 @@ argument-hint: "<line item> <period> vs <comparison>"
 
 # Variance Analysis
 
-**Important**: This skill assists with variance analysis workflows but does not provide financial advice. All analyses should be reviewed by qualified financial professionals before use in reporting.
+**Important**: This skill assists with variance analysis workflows but does not provide financial advice. All analyzes should be reviewed by qualified financial professionals before use in reporting.
 
 Techniques for decomposing variances, materiality thresholds, narrative generation, waterfall chart methodology, and budget vs actual vs forecast comparisons.
 

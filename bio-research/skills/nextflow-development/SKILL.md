@@ -7,7 +7,7 @@ description: Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on se
 
 Run nf-core bioinformatics pipelines on local or public sequencing data.
 
-**Target users:** Bench scientists and researchers without specialized bioinformatics training who need to run large-scale omics analyses—differential expression, variant calling, or chromatin accessibility analysis.
+**Target users:** Bench scientists and researchers without specialized bioinformatics training who need to run large-scale omics analyzes—differential expression, variant calling, or chromatin accessibility analysis.
 
 ## Workflow Checklist
 
@@ -277,7 +277,7 @@ This skill is provided as a prototype example demonstrating how to integrate nf-
 
 It is intended for educational and research purposes and should not be considered production-ready without appropriate validation for your specific use case. Users are responsible for ensuring their computing environment meets pipeline requirements and for verifying analysis results.
 
-Anthropic does not guarantee the accuracy of bioinformatics outputs, and users should follow standard practices for validating computational analyses. This integration is not officially endorsed by or affiliated with the nf-core community.
+Anthropic does not guarantee the accuracy of bioinformatics outputs, and users should follow standard practices for validating computational analyzes. This integration is not officially endorsed by or affiliated with the nf-core community.
 
 ## Attribution
 

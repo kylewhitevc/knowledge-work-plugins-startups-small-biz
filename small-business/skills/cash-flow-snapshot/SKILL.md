@@ -140,7 +140,7 @@ Read `xlsx/SKILL.md` before generating. Produce a workbook with three sheets:
 2. **Detail** — all transactions grouped by window, sorted by date within each
    group. Include a running net column (cumulative inflows minus outflows within
    the window) and a subtotal row at the bottom of each window showing total
-   inflows, total outflows, and net. Grey out past transactions in a separate
+   inflows, total outflows, and net. Gray out past transactions in a separate
    section at the bottom for reference. Ensure all three windows have rows even
    if one is empty — show a "No transactions in this window" placeholder row.
 

@@ -101,7 +101,7 @@ Research and brief on a specific legal question or topic across available source
 
 1. Accept the topic query from the user
 2. Search across connected sources:
-   - **Documents**: Internal memos, prior analyses, playbooks, precedent
+   - **Documents**: Internal memos, prior analyzes, playbooks, precedent
    - **Email**: Prior communications on the topic
    - **Chat**: Team discussions about the topic
    - **CLM**: Related contracts or clauses

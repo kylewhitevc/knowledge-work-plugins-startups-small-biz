@@ -446,7 +446,7 @@ class MeetingManager {
     await this.deleteMeeting(meetingId, {
       schedule_for_reminder: true  // Send cancellation email
     });
-    console.log(`Cancelled meeting ${meetingId}`);
+    console.log(`Canceled meeting ${meetingId}`);
   }
 
   async getUpcomingMeetings() {

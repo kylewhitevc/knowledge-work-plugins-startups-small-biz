@@ -107,7 +107,7 @@ plt.show()
 - Use a consistent, colorblind-friendly palette
 - Use color meaningfully (not decoratively)
 - Highlight the key data point or trend with a contrasting color
-- Grey out less important reference data
+- Gray out less important reference data
 
 **Typography:**
 - Descriptive title that states the insight, not just the metric (e.g., "Revenue grew 23% YoY" not "Revenue by Month")

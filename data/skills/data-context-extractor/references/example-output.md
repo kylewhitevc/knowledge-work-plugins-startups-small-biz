@@ -61,8 +61,8 @@ WHERE order_status != 'TEST'
   AND customer_type != 'INTERNAL'
   AND is_employee_order = FALSE
 
--- Exclude cancelled orders for revenue metrics
-  AND order_status NOT IN ('CANCELLED', 'FRAUDULENT')
+-- Exclude canceled orders for revenue metrics
+  AND order_status NOT IN ('CANCELED', 'FRAUDULENT')
 ```
 
 ---
@@ -74,7 +74,7 @@ WHERE order_status != 'TEST'
 - **Formula**: `SUM(order_total_gross)`
 - **Source**: `CORE.FCT_ORDERS.order_total_gross`
 - **Time grain**: Daily, aggregated to weekly/monthly
-- **Caveats**: Includes orders that may later be cancelled or returned
+- **Caveats**: Includes orders that may later be canceled or returned
 
 ### Net Revenue
 - **Definition**: Actual revenue after returns and discounts
@@ -104,7 +104,7 @@ SELECT
     SUM(order_total_gross) AS gmv,
     COUNT(DISTINCT order_id) AS order_count
 FROM SHOPCO_DW.CORE.FCT_ORDERS
-WHERE order_status NOT IN ('TEST', 'CANCELLED', 'FRAUDULENT')
+WHERE order_status NOT IN ('TEST', 'CANCELED', 'FRAUDULENT')
   AND order_timestamp >= DATEADD(DAY, -30, CURRENT_DATE())
 GROUP BY 1, 2
 ORDER BY 1 DESC, 3 DESC
@@ -124,7 +124,7 @@ SELECT
     COUNT(DISTINCT c.customer_id) AS active_customers
 FROM cohorts c
 JOIN SHOPCO_DW.CORE.FCT_ORDERS o ON c.customer_id = o.customer_id
-WHERE o.order_status NOT IN ('TEST', 'CANCELLED')
+WHERE o.order_status NOT IN ('TEST', 'CANCELED')
 GROUP BY 1, 2
 ORDER BY 1, 2
 ```
@@ -156,7 +156,7 @@ Order and transaction data for ShopCo.
 | **customer_id** | VARCHAR | FK to DIM_CUSTOMERS | NULL for guest checkout |
 | **order_timestamp** | TIMESTAMP_NTZ | When order was placed | UTC |
 | **order_date** | DATE | Date portion of order_timestamp | Partition column |
-| **order_status** | VARCHAR | Current status | PENDING, SHIPPED, DELIVERED, CANCELLED, RETURNED |
+| **order_status** | VARCHAR | Current status | PENDING, SHIPPED, DELIVERED, CANCELED, RETURNED |
 | **channel** | VARCHAR | Acquisition channel | WEB, APP, MARKETPLACE |
 | **order_total_gross** | DECIMAL(12,2) | Pre-discount total | |
 | **discount_amount** | DECIMAL(12,2) | Total discounts applied | |
@@ -178,7 +178,7 @@ SELECT
     SUM(CASE WHEN return_amount > 0 THEN 1 ELSE 0 END) AS orders_with_returns,
     DIV0(SUM(CASE WHEN return_amount > 0 THEN 1 ELSE 0 END), COUNT(*)) AS return_rate
 FROM SHOPCO_DW.CORE.FCT_ORDERS
-WHERE order_status NOT IN ('TEST', 'CANCELLED')
+WHERE order_status NOT IN ('TEST', 'CANCELED')
   AND order_date >= DATEADD(MONTH, -3, CURRENT_DATE())
 GROUP BY 1
 ORDER BY 1

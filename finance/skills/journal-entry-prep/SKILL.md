@@ -69,7 +69,7 @@ Amortize prepaid expenses over their benefit period.
 **Key considerations:**
 - Maintain an amortization schedule with start/end dates and monthly amounts
 - Review for any prepaid items that should be fully expensed (immaterial amounts)
-- Check for cancelled or terminated contracts requiring accelerated amortization
+- Check for canceled or terminated contracts requiring accelerated amortization
 - Verify new prepaids are added to the schedule promptly
 
 ### Payroll Accruals

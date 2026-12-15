@@ -30,4 +30,4 @@ Flag these situations prominently at the top of the brief:
 - **Multiple meetings with the same company:** Research the account once, share across meetings, differentiate by attendees and objectives.
 - **7+ meetings in a week:** Ask whether to prioritize full research for specific accounts or run abbreviated prep for all; default to full for strategic.
 - **Same-day meeting:** Skip confirmation, produce compressed version (company snapshot + top signals + 1-2 talking points), mark as "[Quick Prep]".
-- **Cancelled meetings:** Exclude silently; if status is unclear, include with "[Status unclear — confirm this meeting is still on.]"
+- **Canceled meetings:** Exclude silently; if status is unclear, include with "[Status unclear — confirm this meeting is still on.]"

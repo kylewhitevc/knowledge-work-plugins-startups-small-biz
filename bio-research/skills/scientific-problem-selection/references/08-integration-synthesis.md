@@ -70,7 +70,7 @@ Collect your completed documents:
 
 **Slide 2: Your Approach**
 - New idea/angle
-- Key experiments or analyses
+- Key experiments or analyzes
 - What makes this feasible
 - Decision tree highlights
 

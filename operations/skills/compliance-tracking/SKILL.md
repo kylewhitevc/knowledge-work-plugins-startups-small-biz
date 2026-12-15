@@ -41,4 +41,4 @@ Help track compliance requirements, prepare for audits, and maintain regulatory 
 
 ## Output
 
-Produce compliance status dashboards, gap analyses, audit prep checklists, and evidence collection plans.
+Produce compliance status dashboards, gap analyzes, audit prep checklists, and evidence collection plans.

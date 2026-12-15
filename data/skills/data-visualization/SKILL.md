@@ -243,7 +243,7 @@ fig.show()
 ### Color
 
 - **Use color purposefully**: Color should encode data, not decorate
-- **Highlight the story**: Use a bright accent color for the key insight; grey everything else
+- **Highlight the story**: Use a bright accent color for the key insight; gray everything else
 - **Sequential data**: Use a single-hue gradient (light to dark) for ordered values
 - **Diverging data**: Use a two-hue gradient with neutral midpoint for data with a meaningful center
 - **Categorical data**: Use distinct hues, maximum 6-8 before it gets confusing

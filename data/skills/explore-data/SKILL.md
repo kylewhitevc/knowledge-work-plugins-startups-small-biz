@@ -139,9 +139,9 @@ Based on the column profile, recommend:
 - **Natural groupings** or hierarchies apparent in the data
 - **Potential join keys** linking to other tables (ID columns, foreign keys)
 
-### 7. Recommend Follow-Up Analyses
+### 7. Recommend Follow-Up Analyzes
 
-Suggest 3-5 specific analyses the user could run next:
+Suggest 3-5 specific analyzes the user could run next:
 
 - "Trend analysis on [metric] by [time_column] grouped by [dimension]"
 - "Distribution deep-dive on [skewed_column] to understand outliers"
@@ -166,7 +166,7 @@ Suggest 3-5 specific analyses the user could run next:
 [flagged issues with severity]
 
 ### Recommended Explorations
-[numbered list of suggested follow-up analyses]
+[numbered list of suggested follow-up analyzes]
 ```
 
 ---

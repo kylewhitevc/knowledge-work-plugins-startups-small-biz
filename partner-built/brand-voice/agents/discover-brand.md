@@ -100,7 +100,7 @@ Categorize every discovered source into one of five tiers:
 - **AUTHORITATIVE**: Official brand guides, C-suite-approved decks, published style guides. Highest trust.
 - **OPERATIONAL**: Templates, playbooks, email sequences, sales decks. Show brand in practice.
 - **CONVERSATIONAL**: Call transcripts, meeting notes, Slack threads. Reveal implicit brand voice.
-- **CONTEXTUAL**: Design files, competitor mentions, industry analyses. Inform but don't define.
+- **CONTEXTUAL**: Design files, competitor mentions, industry analyzes. Inform but don't define.
 - **STALE**: Outdated docs superseded by newer versions. Flag but deprioritize.
 
 Apply ranking weights (see skills/discover-brand/references/source-ranking.md for details):

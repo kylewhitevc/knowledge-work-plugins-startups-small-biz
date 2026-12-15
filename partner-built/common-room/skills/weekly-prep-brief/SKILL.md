@@ -32,7 +32,7 @@ Present the identified meetings to the user for confirmation before beginning re
 > - [Company] — [Day], [Time] — [Attendees]
 > - ..."
 
-This prevents wasted research on cancelled or incorrect meetings.
+This prevents wasted research on canceled or incorrect meetings.
 
 ### Step 3: Research Each Meeting
 
@@ -123,4 +123,4 @@ Do not generate a full meeting prep section (company snapshot, signal highlights
 
 ## Reference Files
 
-- **`references/briefing-guide.md`** — guidelines for structuring briefings, prioritization logic, and how to handle edge cases (cancelled meetings, new accounts with no data, etc.)
+- **`references/briefing-guide.md`** — guidelines for structuring briefings, prioritization logic, and how to handle edge cases (canceled meetings, new accounts with no data, etc.)

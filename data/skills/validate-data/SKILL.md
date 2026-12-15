@@ -79,7 +79,7 @@ Review whether:
 
 Provide specific, actionable suggestions:
 
-- Additional analyses that would strengthen the conclusions
+- Additional analyzes that would strengthen the conclusions
 - Caveats or limitations that should be noted
 - Better visualizations or framings for key points
 - Missing context that stakeholders would want
@@ -92,7 +92,7 @@ Rate the analysis on a 3-level scale:
 
 **Share with noted caveats** -- Analysis is largely correct but has specific limitations or assumptions that must be communicated to stakeholders. List the required caveats.
 
-**Needs revision** -- Found specific errors, methodological issues, or missing analyses that should be addressed before sharing. List the required changes with priority order.
+**Needs revision** -- Found specific errors, methodological issues, or missing analyzes that should be addressed before sharing. List the required changes with priority order.
 
 ## Output Format
 
@@ -274,7 +274,7 @@ For any key number in your analysis, verify it passes the "smell test":
 
 1. **Calculate the same metric two different ways** and verify they match
 2. **Spot-check individual records** -- pick a few specific entities and trace their data manually
-3. **Compare to known benchmarks** -- match against published dashboards, finance reports, or prior analyses
+3. **Compare to known benchmarks** -- match against published dashboards, finance reports, or prior analyzes
 4. **Reverse engineer** -- if total revenue is X, does per-user revenue times user count approximately equal X?
 5. **Boundary checks** -- what happens when you filter to a single day, a single user, or a single category? Are those micro-results sensible?
 
@@ -354,12 +354,12 @@ Output:
 """
 ```
 
-### Version Control for Analyses
+### Version Control for Analyzes
 
 - Save queries and code in version control (git) or a shared docs system
 - Note the date of the data snapshot used
 - If an analysis is re-run with updated data, document what changed and why
-- Link to prior versions of recurring analyses for trend comparison
+- Link to prior versions of recurring analyzes for trend comparison
 
 ## Examples
 
@@ -378,6 +378,6 @@ Output:
 ## Tips
 
 - Run /validate-data before any high-stakes presentation or decision
-- Even quick analyses benefit from a sanity check -- it takes a minute and can save your credibility
+- Even quick analyzes benefit from a sanity check -- it takes a minute and can save your credibility
 - If the validation finds issues, fix them and re-validate
 - Share the validation output alongside your analysis to build stakeholder confidence

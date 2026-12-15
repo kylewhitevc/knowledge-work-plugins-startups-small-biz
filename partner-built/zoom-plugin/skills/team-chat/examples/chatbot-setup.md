@@ -380,7 +380,7 @@ async function handleButtonClick(payload, res) {
         break;
 
       case 'cancel':
-        await sendTextMessage(toJid, accountId, '❌ Cancelled');
+        await sendTextMessage(toJid, accountId, '❌ Canceled');
         break;
 
       default:

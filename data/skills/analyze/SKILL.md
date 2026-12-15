@@ -1,6 +1,6 @@
 ---
 name: analyze
-description: Answer data questions -- from quick lookups to full analyses. Use when looking up a single metric, investigating what's driving a trend or drop, comparing segments over time, or preparing a formal data report for stakeholders.
+description: Answer data questions -- from quick lookups to full analyzes. Use when looking up a single metric, investigating what's driving a trend or drop, comparing segments over time, or preparing a formal data report for stakeholders.
 argument-hint: "<question>"
 ---
 
@@ -53,7 +53,7 @@ Parse the user's question and determine:
 - Calculate relevant metrics, aggregations, and comparisons
 - Identify patterns, trends, outliers, and anomalies
 - Compare across dimensions (time periods, segments, categories)
-- For complex analyses, break the problem into sub-questions and address each
+- For complex analyzes, break the problem into sub-questions and address each
 
 ### 4. Validate Before Presenting
 
@@ -73,7 +73,7 @@ If any check raises concerns, investigate and note caveats.
 - State the answer directly with relevant context
 - Include the query used (collapsed or in a code block) for reproducibility
 
-**For full analyses:**
+**For full analyzes:**
 - Lead with the key finding or insight
 - Support with data tables and/or visualizations
 - Note methodology and any caveats
